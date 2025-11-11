@@ -1,0 +1,34 @@
+# Compiled binaries and objects
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# Build directories
+/build/
+/bin/
+/Debug/
+/Release/
+
+# IDE and tooling
+.vs/
+.vscode/
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.cache
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+
